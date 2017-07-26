@@ -1,4 +1,4 @@
-Welcome to the Netconv
+Netconv Converting TinyCAD net list to KiCAD format
 
 ![Screen shot](https://github.com/beischer/netconv/blob/master/img/netconv-screenshot.png)
 
