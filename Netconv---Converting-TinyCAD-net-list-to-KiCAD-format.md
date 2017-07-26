@@ -11,4 +11,7 @@ Output KiCAD netlist: Your name for the file that Netconv generates.
 
 Press "Do Convert!" to run!
 
+# Download installer
+[Version 1.6](https://github.com/beischer/netconv/blob/master/exe/netconv-setup-1.6.exe)
+
 
